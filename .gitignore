@@ -1,0 +1,37 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*. pdb
+
+# IDE
+.idea/
+.vscode/
+*. swp
+*.swo
+*~
+. DS_Store
+
+# Project specific
+/storage/
+/mnt/
+*. log
+
+# Test artifacts
+/tmp/
+/test-data/
+
+# Benchmarks
+/criterion/
+
+# Documentation build
+/target/doc/
+
+# Coverage
+*. profraw
+*.profdata
+/coverage/
+
+# Temp files
+*.tmp
+*.temp
